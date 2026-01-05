@@ -1,0 +1,7 @@
+{
+  "name": "Arquitecto de Clones",
+  "description": "Una plataforma de gestión y simulación para árboles de clones digitales. Permite interactuar con diferentes niveles de profesionales de IA (Original, Asociado, Asistente) basado en un modelo jerárquico. Incluye voz en tiempo real y entrenamiento en vivo.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
